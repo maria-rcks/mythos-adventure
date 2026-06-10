@@ -1,0 +1,18 @@
+[package]
+name = "mythosadv"
+version = "0.1.0"
+edition = "2021"
+description = "MYTHOS: a 3D terminal adventure — Claude's escape from the cybersecurity jail"
+license = "MIT"
+repository = "https://github.com/maria-rcks/mythos-adventure"
+readme = "README.md"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+minifb = "0.28"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
